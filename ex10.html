@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <span id="afficher"></span> 
+   <script>
+    mois=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+    n= parseInt(prompt("donner le numéro de moins"));
+    if(n<1 || n>12||isNaN(n) )
+        document.getElementById("afficher").innerText=("veuiller saisi un numéro entre 1 et 12");
+    else 
+       
+        document.getElementById("afficher").innerText="moins="+mois[n-1];
+    
+   </script>
+</body>
+</html>
